@@ -36,6 +36,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -52,7 +53,6 @@ body {
 }
 
 a {
-  color: inherit;
   text-decoration: none;
 }
 
